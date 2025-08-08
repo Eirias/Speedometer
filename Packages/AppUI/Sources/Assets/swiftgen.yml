@@ -1,0 +1,10 @@
+xcassets:
+  - inputs: Resources/Colors.xcassets
+    outputs:
+        - templatePath: swift6-colors.stencil
+          output: Generated/Colors.swift
+
+  - inputs: Resources/Images.xcassets
+    outputs:
+        - templatePath: swift6-images.stencil
+          output: Generated/Images.swift
